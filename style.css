@@ -3,23 +3,23 @@
   display: none;
 }
 /* "People also ask" items containing AI Overviews */
-div[data-initq] div[jsname]:has(> div[id] > div[data-q] .YzCcne) {
+div[data-initq] div[jsname]:has(> div[id] > div[data-q] .YzCcne, > div[id] > div[data-q] path[d^="M235.5 471C235.5 438.423 229.22 407.807"]) {
   display: none;
 }
 
 /* Structural fallbacks top of page AI Overviews */
 /* Pre-rendered AI Overview, e.g. https://www.google.com/search?q=encanto+2+plot */
-#rcnt > style:first-child + div > div[data-hveid] > div[data-hveid] > div[id] > div:has(a[href^="https://support.google.com/websearch?p=ai_overviews"], path[d^="M235.5 471C235.5 438.423 229.22 407.807"]),
+:is(#rcnt, #rcnt > div[role="main"]) > style:first-child + div > div[data-hveid] > div[data-hveid] > div[id] > div:has(a[href^="https://support.google.com/websearch?p=ai_overviews"], path[d^="M235.5 471C235.5 438.423 229.22 407.807"]),
 /* No wrapper div[id] variant, e.g. https://www.google.com/search?q=plagiarism */
-#rcnt > style:first-child + div > div[data-hveid] > div[data-hveid] > div[class]:has(a[href^="https://support.google.com/websearch?p=ai_overviews"], path[d^="M235.5 471C235.5 438.423 229.22 407.807"]) {
+:is(#rcnt, #rcnt > div[role="main"]) > style:first-child + div > div[data-hveid] > div[data-hveid] > div[class]:has(a[href^="https://support.google.com/websearch?p=ai_overviews"], path[d^="M235.5 471C235.5 438.423 229.22 407.807"]) {
   display: none;
 }
 
 /* Structural fallbacks for dynamic AI Overview, which displays Searching…, Generating… */
 /* Wrapper div[id] variant, e.g. https://www.google.com/search?q=how+many+pickles */
-#rcnt > style:first-child + div > div[data-hveid] > div[data-hveid] > div[id] > div:has([data-async-type="folsrch"]),
+:is(#rcnt, #rcnt > div[role="main"]) > style:first-child + div > div[data-hveid] > div[data-hveid] > div[id] > div:has([data-async-type="folsrch"]),
 /* No wrapper div[id] variant */
-#rcnt > style:first-child + div > div[data-hveid] > div[data-hveid] > div[class]:has([data-async-type="folsrch"]) {
+:is(#rcnt, #rcnt > div[role="main"]) > style:first-child + div > div[data-hveid] > div[data-hveid] > div[class]:has([data-async-type="folsrch"]) {
   display: none;
 }
 

@@ -25,3 +25,7 @@ Please include:
 - Relevant screenshots if applicable
 
 If you don't have a GitHub account, you can use the [Browser Extension Feedback & Support form](https://soitis.dev/extensions/feedback) on our website instead, or email [extensions@soitis.dev](mailto:extensions@soitis.dev).
+
+## Credits
+
+Icon adapted from [Invisible face](https://game-icons.net/1x1/delapouite/invisible-face.html) by [Delapouite](https://delapouite.com/) on [game-icons.net](https://game-icons.net/), licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).

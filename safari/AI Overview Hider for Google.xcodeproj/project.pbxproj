@@ -102,6 +102,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		C04D00012FF0000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		FBE284042D1E3694000643D7 /* AI Overview Hider for Google.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "AI Overview Hider for Google.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		FBE284162D1E3694000643D7 /* AI Overview Hider for Google.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "AI Overview Hider for Google.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		FBE284222D1E3694000643D7 /* AI Overview Hider for Google Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "AI Overview Hider for Google Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -282,6 +283,7 @@
 				FBE285AB2D1E5061000643D7 /* AI Overview Hider for Google.entitlements */,
 				FBE285AC2D1E5061000643D7 /* AppDelegate.swift */,
 				FBE285AE2D1E5061000643D7 /* Main.storyboard */,
+				C04D00012FF0000000000001 /* Info.plist */,
 			);
 			path = "macOS (App)";
 			sourceTree = "<group>";
@@ -777,6 +779,7 @@
 				DEVELOPMENT_TEAM = 2RDKJDLNY8;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "AI Overview Hider for Google";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
@@ -811,6 +814,7 @@
 				DEVELOPMENT_TEAM = 2RDKJDLNY8;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "AI Overview Hider for Google";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;

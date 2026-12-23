@@ -23,3 +23,5 @@ inkscape -w 128 -h 128 ./appicon.svg -o ../safari/Shared\ \(App\)/Assets.xcasset
 inkscape -w 256 -h 256 ./appicon.svg -o ../safari/Shared\ \(App\)/Assets.xcassets/AppIcon.appiconset/appicon256.png
 inkscape -w 512 -h 512 ./appicon.svg -o ../safari/Shared\ \(App\)/Assets.xcassets/AppIcon.appiconset/appicon512.png
 inkscape -w 1024 -h 1024 ./appicon.svg -o ../safari/Shared\ \(App\)/Assets.xcassets/AppIcon.appiconset/appicon1024.png
+inkscape -w 1024 -h 1024 ./appicon-fullbleed.svg -o ../safari/Shared\ \(App\)/Assets.xcassets/AppIcon.appiconset/appicon1024-fullbleed.png
+inkscape -w 384 -h 384 ./appicon.svg -o ../safari/Shared\ \(App\)/Resources/Icon.png

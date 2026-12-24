@@ -9,7 +9,7 @@ import SafariServices
 typealias PlatformViewController = NSViewController
 #endif
 
-let extensionBundleIdentifier = "dev.soitis.AI-Overview-Hider-for-Google.Extension"
+let extensionBundleIdentifier = Bundle.main.bundleIdentifier! + ".Extension"
 
 class ViewController: PlatformViewController, WKNavigationDelegate, WKScriptMessageHandler {
 

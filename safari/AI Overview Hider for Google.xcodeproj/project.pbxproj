@@ -583,7 +583,7 @@
 				DEVELOPMENT_TEAM = 2RDKJDLNY8;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "AI Overview Hider for Google Extension";
+				INFOPLIST_KEY_CFBundleDisplayName = "AI Overview Hider for Google Dev Extension";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -595,7 +595,7 @@
 					"-framework",
 					SafariServices,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "dev.soitis.AI-Overview-Hider-for-Google.Extension";
+				PRODUCT_BUNDLE_IDENTIFIER = "dev.soitis.AI-Overview-Hider-for-Google.Debug.Extension";
 				PRODUCT_NAME = "AI Overview Hider for Google Extension";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -644,7 +644,7 @@
 				DEVELOPMENT_TEAM = 2RDKJDLNY8;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "iOS (App)/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "AI Overview Hider for Google";
+				INFOPLIST_KEY_CFBundleDisplayName = "AI Overview Hider for Google Dev";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
@@ -662,7 +662,7 @@
 					"-framework",
 					WebKit,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "dev.soitis.AI-Overview-Hider-for-Google";
+				PRODUCT_BUNDLE_IDENTIFIER = "dev.soitis.AI-Overview-Hider-for-Google.Debug";
 				PRODUCT_NAME = "AI Overview Hider for Google";
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -717,7 +717,7 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "AI Overview Hider for Google Extension";
+				INFOPLIST_KEY_CFBundleDisplayName = "AI Overview Hider for Google Dev Extension";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -729,7 +729,7 @@
 					"-framework",
 					SafariServices,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "dev.soitis.AI-Overview-Hider-for-Google.Extension";
+				PRODUCT_BUNDLE_IDENTIFIER = "dev.soitis.AI-Overview-Hider-for-Google.Debug.Extension";
 				PRODUCT_NAME = "AI Overview Hider for Google Extension";
 				SDKROOT = macosx;
 				SKIP_INSTALL = YES;
@@ -780,7 +780,7 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "macOS (App)/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "AI Overview Hider for Google";
+				INFOPLIST_KEY_CFBundleDisplayName = "AI Overview Hider for Google Dev";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
@@ -795,7 +795,7 @@
 					"-framework",
 					WebKit,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "dev.soitis.AI-Overview-Hider-for-Google";
+				PRODUCT_BUNDLE_IDENTIFIER = "dev.soitis.AI-Overview-Hider-for-Google.Debug";
 				PRODUCT_NAME = "AI Overview Hider for Google";
 				SDKROOT = macosx;
 				SWIFT_EMIT_LOC_STRINGS = YES;

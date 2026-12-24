@@ -13,6 +13,6 @@
     "copy-mv3": "soext prepare --mv 3"
   },
   "devDependencies": {
-    "@soitis/soext": "0.0.3"
+    "@soitis/soext": "0.0.4"
   }
 }

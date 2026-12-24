@@ -1,4 +1,6 @@
 .DS_Store
-manifest.json
+.scratch
+/manifest.json
+dist/
 node_modules/
-web-ext-artifacts/
+release-notes.md
